@@ -1,0 +1,225 @@
+{
+    "especialidad": "Odontología",
+    "preguntas": [
+        {
+            "numero": 1,
+            "pregunta": "En la localidad del Maná, se realizó una investigación para medir la prevalencia de la caries dental en escolares de 3 a 15 años; el resultado obtenido fue una prevalencia global de caries (PGC) en dentición decidua de 59.1% con un índice de caries (IC) de 58.3-59.9%; en dentición mixta la PGC fue de 85.6% y el IC 85.0-86.2%; en dentición permanente la PGC 57.6% y la IC 58.5-59.5%. ¿Qué diseño de estudio se realizó?",
+            "opciones": [
+                "Transversal",
+                "Casos y controles",
+                "Cohorte",
+                "Ecológicos"
+            ],
+            "respuesta": 0
+        },
+        {
+            "numero": 2,
+            "pregunta": "En un establecimiento de salud el equipo multidisciplinario de salud (EMS) esta desorganizado y no realiza las visitas domiciliarias a personas que necesitan esta atención. En la atención primaria, esto se considera una cuestión ética de ...",
+            "opciones": [
+                "planificación",
+                "ejecución",
+                "decisión",
+                "actitud"
+            ],
+            "respuesta": 1
+        },
+        {
+            "numero": 3,
+            "pregunta": "En el presente año 2024, se desea realizar un estudio experimental en pacientes mayor de 18 años con diagnóstico de diabetes mellitus tipo 2 en donde se evalúe la eficacia del uso de estevia en el control de glucemia versus el tratamiento estándar, para lo cual el muestreo es probabilístico. ¿Cuál es la técnica de muestreo adecuada a utilizar?",
+            "opciones": [
+                "Por juicios",
+                "Intencionado",
+                "Aleatorio simple",
+                "Por conveniencia"
+            ],
+            "respuesta": 2
+        },
+        {
+            "numero": 4,
+            "pregunta": "¿Qué tipo de estudio busca evaluar la relación causa-efecto?",
+            "opciones": [
+                "Descriptivo",
+                "Experimental",
+                "Analítico",
+                "Casos y Controles"
+            ],
+            "respuesta": 2
+        },
+        {
+            "numero": 5,
+            "pregunta": "El jefe del centro de salud de Cabanaconde, revisa la historia clínica de una gestante de 28 semanas que presentó una denuncia por violencia familiar en la comisaria del sector. Dicha paciente fue atendida por la psicóloga, la obstetra realizó el seguimiento e intervención en la familia y comunidad. ¿A qué tipo de atributo pertenece esta intervención?",
+            "opciones": [
+                "Primer contacto",
+                "Acceso",
+                "Continuidad",
+                "Longitudinalidad"
+            ],
+            "respuesta": 3
+        },
+        {
+            "numero": 6,
+            "pregunta": "Una paciente de 25 años, luego de un esguince de tobillo derecho, inicia un programa de rehabilitación con fisioterapia. ¿A qué nivel de prevención corresponde dicha acción?",
+            "opciones": [
+                "Secundaria",
+                "Primaria",
+                "Terciaria",
+                "Cuaternaria"
+            ],
+            "respuesta": 2
+        },
+        {
+            "numero": 7,
+            "pregunta": "Durante su SERUMS se produce una muerte materna en su jurisdicción, por este motivo el jefe de establecimiento solicita una auditoría ...",
+            "opciones": [
+                "dirimente",
+                "de caso",
+                "programada",
+                "de gestión clínica"
+            ],
+            "respuesta": 1
+        },
+        {
+            "numero": 8,
+            "pregunta": "Varón de 16 años, es evaluado en el consultorio odontológico y durante el examen se detectan lesiones iniciales de caries, flujo salival disminuido, estructura dentaria con fosas y fisuras profundas. Manifiesta que tiene predilección por el consumo de azúcares. ¿Qué tipo de determinante condiciona su riesgo de caries dental?",
+            "opciones": [
+                "Ambiental",
+                "Biogenética",
+                "Económico",
+                "Conductual"
+            ],
+            "respuesta": 1
+        },
+        {
+            "numero": 9,
+            "pregunta": "Al realizar una actividad de intervención comunitaria para la provisión de servicios, donde planifico, organizo, dirijo y controlo, estoy realizado una gestión ...",
+            "opciones": [
+                "por procesos",
+                "de la calidad",
+                "de evaluación",
+                "orientada a resultados"
+            ],
+            "respuesta": 0
+        },
+        {
+            "numero": 10,
+            "pregunta": "En una comunidad se requiere validar la eficacia de un tratamiento alternativo para el manejo del dengue sin signos de alarma. ¿Cuál de los siguientes diseños de investigación aplicaría considerando el de mayor jerarquía?",
+            "opciones": [
+                "Ensayo clínico aleatorizado",
+                "Estudio transversal",
+                "Estudio de cohorte",
+                "Caso clínico"
+            ],
+            "respuesta": 0
+        },
+        {
+            "numero": 11,
+            "pregunta": "¿Cuál es un requisito indispensable para participar en procedimientos de selección y/o contratar con el Estado?",
+            "opciones": [
+                "Registro nacional de proveedores",
+                "Antecedentes policiales",
+                "Antecedentes penales",
+                "Documento nacional de identidad"
+            ],
+            "respuesta": 0
+        },
+        {
+            "numero": 12,
+            "pregunta": "En un establecimiento de salud se inicia un proyecto basado en procesos para aumentar el parto institucional, las actividades correspondientes a la atención del parto constituyen parte del proceso:",
+            "opciones": [
+                "Estratégico",
+                "Soporte",
+                "Asistencial",
+                "Operativo"
+            ],
+            "respuesta": 3
+        },
+        {
+            "numero": 13,
+            "pregunta": "En la investigación biomédica y epidemiológica; los reportes deben seguir un estilo de publicación. El más usado es:",
+            "opciones": [
+                "Vancouver",
+                "Chicago",
+                "Harvard",
+                "Modern Language Association"
+            ],
+            "respuesta": 0
+        },
+        {
+            "numero": 14,
+            "pregunta": "Usted se encuentra trabajando en un centro de salud ubicado en la costa del Perú, en donde su población adscrita tiene una alta incidencia de pubertad precoz en niñas, en el año 2023; por lo que plantea el estudio \"Asociación del nivel de biopolímeros en sangre y la pubertad precoz en el centro de salud\". ¿Cuál es el estudio de mayor potencia inferencial para\nesta asociación?",
+            "opciones": [
+                "Ensayo clínico aleatorio y paralelo",
+                "Estudio de cohorte",
+                "Estudio cuasiexperimental",
+                "Casos y controles"
+            ],
+            "respuesta": 1
+        },
+        {
+            "numero": 15,
+            "pregunta": "En el indicador definido por: (N° de casos de diabetes registrados) / (Total de casos de diabetes atendidos en el periodo registrados por HIS E10, E11, E13, E14 y O24) *100, indica la …",
+            "opciones": [
+                "cobertura de la vigilancia epidemiológica de diabetes mellitus del establecimiento de salud",
+                "frecuencia de pacientes con diabetes mellitus nuevos",
+                "cantidad de pacientes con complicaciones crónicas",
+                "cantidad de pacientes con complicaciones agudas"
+            ],
+            "respuesta": 0
+        },
+        {
+            "numero": 16,
+            "pregunta": "En relación a los derechos humanos, establecidos en la Declaración Universal de la UNESCO sobre la diversidad cultural. ¿Cuál de los enunciados corresponde?",
+            "opciones": [
+                "Se puede invocar la diversidad cultural para vulnerar los derechos humano",
+                "Se prioriza derechos de las personas que pertenecen a mayorías",
+                "Su defensa es un imperativo ético",
+                "Separable del respeto de la dignidad de la persona humana"
+            ],
+            "respuesta": 2
+        },
+        {
+            "numero": 17,
+            "pregunta": "Una investigación es un proceso sistemático, organizado y objetivo, destinado a responder a una pregunta. El término sistemático va en referencia al …",
+            "opciones": [
+                "método científico",
+                "enfoque cuantitativo",
+                "enfoque cualitativo",
+                "planteamiento del problema"
+            ],
+            "respuesta": 0
+        },
+        {
+            "numero": 18,
+            "pregunta": "Con respecto al tratamiento de la tuberculosis; aquel paciente que ingresa a un nuevo tratamiento luego de haber terminado o cambiado permanentemente a un esquema de tratamiento por fracaso bacteriológico, falla de respuesta clínica y drogo-resistencia. El tratamiento se considera:",
+            "opciones": [
+                "Fallido",
+                "Reingreso",
+                "Abandono",
+                "Recaída"
+            ],
+            "respuesta": 0
+        },
+        {
+            "numero": 19,
+            "pregunta": "Adolescente femenino, acude a su control periodontal post tratamiento inicial, presenta persistencia de profundidades de bolsa periodontal mayores a 3 mm acompañados de sangrado y agrandamiento gingival; a la reevaluación periodontal básica simplificada sigue presentando un índice EPBs 4. De acuerdo a la norma técnica de gingivitis y periodontitis del MINSA. ¿Cuál es la conducta a seguir?",
+            "opciones": [
+                "Retratamiento periodontal",
+                "Referencia a establecimiento de mayor complejidad",
+                "Teleconsulta con especialista",
+                "Contrarreferencia a establecimiento de menor complejidad"
+            ],
+            "respuesta": 1
+        },
+        {
+            "numero": 20,
+            "pregunta": "María ha realizado su trabajo de investigación, basándose en la descripción y exploración de las relaciones entre fenómenos, generando hipótesis de trabajo. ¿A qué tipo de estudio corresponde?",
+            "opciones": [
+                "Ensayo Clínico",
+                "Caso Control",
+                "Descriptivo",
+                "Cohorte"
+            ],
+            "respuesta": 2
+        }
+    ]
+}

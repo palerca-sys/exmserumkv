@@ -1,0 +1,12 @@
+[
+    {
+        "nombre": "SERUM 2024 - II",
+        "especialidad": "Odontología",
+        "archivo": "EXAMEN/serum_odontologia_2024_ii.json"
+    },
+    {
+        "nombre": "SERUM 2025 - I",
+        "especialidad": "Odontología",
+        "archivo": "EXAMEN/serum_2025_i.json"
+    }
+]

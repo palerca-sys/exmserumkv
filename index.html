@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Pantalla de Login -->
+    <div id="login" class="pantalla activa">
+        <div class="card-login">
+            <div class="login-icono">
+                <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2a5 5 0 0 1 5 5v3a5 5 0 0 1-10 0V7a5 5 0 0 1 5-5Z"/>
+                    <path d="M9.5 14.25 8 22h8l-1.5-7.75"/>
+                    <circle cx="12" cy="7" r="1" fill="currentColor"/>
+                </svg>
+            </div>
+            <h1>EXAMEN SERUM</h1>
+            <p class="login-subtitulo">Ingresa tus credenciales para acceder</p>
+            <div class="campo">
+                <label for="login-usuario">Usuario</label>
+                <input type="text" id="login-usuario" placeholder="Tu usuario" autocomplete="off">
+            </div>
+            <div class="campo">
+                <label for="login-contraseña">Contraseña</label>
+                <div class="campo-password">
+                    <input type="password" id="login-contraseña" placeholder="Tu contraseña">
+                    <button type="button" id="btn-toggle-password" class="btn-toggle-password">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                            <circle cx="12" cy="12" r="3"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div id="login-error" class="login-error oculto">Usuario o contraseña incorrectos</div>
+            <button id="btn-login">Ingresar</button>
+        </div>
+    </div>
+
+    <!-- Pantalla de Inicio -->
+    <div id="inicio" class="pantalla">
+        <div class="card">
+            <div class="card-header">
+                <h1>EXAMEN SERUM</h1>
+                <button id="btn-cerrar-sesion" class="btn-cerrar-sesion">Cerrar sesión</button>
+            </div>
+            <div class="campo">
+                <label>Usuario:</label>
+                <p id="usuario-identificado" class="usuario-identificado"></p>
+            </div>
+            <div class="campo">
+                <label for="select-examen">Examen:</label>
+                <select id="select-examen">
+                    <option value="">Cargando exámenes...</option>
+                </select>
+            </div>
+            <div class="campo">
+                <label>Tiempo:</label>
+                <div class="opciones-tiempo">
+                    <label class="opcion-tiempo">
+                        <input type="radio" name="tiempo" value="30"> 30 minutos
+                    </label>
+                    <label class="opcion-tiempo">
+                        <input type="radio" name="tiempo" value="60" checked> 60 minutos
+                    </label>
+                    <label class="opcion-tiempo">
+                        <input type="radio" name="tiempo" value="90"> 1 hora 30 min
+                    </label>
+                    <label class="opcion-tiempo">
+                        <input type="radio" name="tiempo" value="120"> 2 horas
+                    </label>
+                    <label class="opcion-tiempo">
+                        <input type="radio" name="tiempo" value="0"> Sin límite
+                    </label>
+                </div>
+            </div>
+            <button id="btn-iniciar">Iniciar Examen</button>
+        </div>
+    </div>
+
+    <!-- Pantalla del Examen -->
+    <div id="examen" class="pantalla">
+        <div class="barra-superior">
+            <span id="usuario-nombre"></span>
+            <span id="temporizador">--:--</span>
+            <button id="btn-finalizar" class="btn-finalizar">Finalizar</button>
+        </div>
+        <div class="card-pregunta">
+            <div class="pregunta-numero">
+                <span id="num-pregunta">1</span>
+                <span class="pregunta-total" id="total-preguntas">de 10</span>
+            </div>
+            <div class="pregunta-header">
+                <h2 id="enunciado"></h2>
+                <button id="btn-leer" class="btn-leer" title="Leer pregunta">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+                        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+                    </svg>
+                </button>
+            </div>
+            <div id="opciones"></div>
+            <div id="retroalimentacion" class="oculto"></div>
+            <button id="btn-siguiente" class="oculto">Siguiente</button>
+        </div>
+    </div>
+
+    <!-- Pantalla de Resultados -->
+    <div id="resultados" class="pantalla">
+        <div class="card">
+            <h1>Resultados</h1>
+            <p id="resultado-examen"></p>
+            <p id="resultado-nombre"></p>
+            <p id="resultado-puntaje"></p>
+            <p id="resultado-tiempo"></p>
+            <button id="btn-reiniciar">Reiniciar</button>
+        </div>
+    </div>
+
+    <script src="ia-link.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
